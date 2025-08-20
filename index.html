@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">GrandStay Hotel</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#rooms">Rooms</a></li>
+                <li><a href="#facilities">Facilities</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="hero parallax" id="home">
+            <h1>Welcome to GrandStay Hotel</h1>
+            <p>Experience luxury and comfort in the heart of the city</p>
+            <button class="book-btn" onclick="scrollToSection('contact')">Book Now</button>
+            <div class="stats animate">
+                <div class="stat">
+                    <span class="counter" data-target="120">0</span>
+                    <span>Rooms</span>
+                </div>
+                <div class="stat">
+                    <span class="counter" data-target="3500">0</span>
+                    <span>Guests Served</span>
+                </div>
+                <div class="stat">
+                    <span class="counter" data-target="4">0</span>
+                    <span>Restaurants</span>
+                </div>
+                <div class="stat">
+                    <span class="counter" data-target="5">0</span>
+                    <span>Star Rating</span>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="rooms" id="rooms">
+            <h2>Our Rooms</h2>
+            <div class="room-cards">
+                <div class="room-card animate">
+                    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" alt="Deluxe Room">
+                    <h3>Deluxe Room</h3>
+                    <p>Spacious room with king-size bed, city view, and modern amenities.</p>
+                </div>
+                <div class="room-card animate">
+                    <img src="https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?auto=format&fit=crop&w=400&q=80" alt="Suite">
+                    <h3>Suite</h3>
+                    <p>Luxury suite with living area, balcony, and complimentary breakfast.</p>
+                </div>
+                <div class="room-card animate">
+                    <img src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=400&q=80" alt="Family Room">
+                    <h3>Family Room</h3>
+                    <p>Perfect for families, includes two queen beds and a play area for kids.</p>
+                </div>
+            </div>
+        </section>
+        <section class="facilities" id="facilities">
+            <h2>Facilities</h2>
+            <ul class="facility-list">
+                <li class="animate">Swimming Pool</li>
+                <li class="animate">Spa & Wellness</li>
+                <li class="animate">24/7 Room Service</li>
+                <li class="animate">Free Wi-Fi</li>
+                <li class="animate">Restaurant & Bar</li>
+            </ul>
+        </section>
+        <!-- Flip Card Demo Section -->
+        <section class="flip-demo animate" id="flip-demo">
+            <h2>Meet Our Manager</h2>
+            <div class="flip-card" onclick="flipCard(this)">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="IMG_20250622_075003.jpg" alt="Manager" style="width:200px;height:200px;border-radius:50%;margin-bottom:1rem;">
+                        <h3>Mr. Dharnesh</h3>
+                        <p>General Manager</p>
+                    </div>
+                    <div class="flip-card-back">
+                        <h3>About Dharnesh</h3>
+                        <p>20+ years in hospitality. Loves to ensure every guest feels at home!</p>
+                        <p>Email: dharnesh@grandstay.com</p>
+                    </div>
+                </div>
+            </div>
+            <p style="margin-top:1rem;">Click the card to flip !</p>
+        </section>
+        <section class="offers animate" id="offers">
+            <h2>Special Offers</h2>
+            <div class="offer-cards">
+                <div class="offer-card">
+                    <h3>Summer Escape</h3>
+                    <p>Book 3 nights and get 1 night free! Includes breakfast and spa access.</p>
+                </div>
+                <div class="offer-card">
+                    <h3>Family Fun</h3>
+                    <p>Kids stay free with two adults. Free tickets to the city zoo included.</p>
+                </div>
+                <div class="offer-card">
+                    <h3>Romantic Getaway</h3>
+                    <p>Enjoy a candlelight dinner and room upgrade for couples.</p>
+                </div>
+            </div>
+        </section>
+        <!-- Gallery Section -->
+        <section class="gallery" id="gallery">
+            <h2>Gallery</h2>
+            <div class="gallery-slider animate">
+                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80" alt="Hotel View" class="gallery-img active">
+                <img src="https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?auto=format&fit=crop&w=600&q=80" alt="Lobby" class="gallery-img">
+                <img src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=600&q=80" alt="Pool" class="gallery-img">
+                <button class="gallery-btn prev" onclick="changeSlide(-1)">&#10094;</button>
+                <button class="gallery-btn next" onclick="changeSlide(1)">&#10095;</button>
+            </div>
+        </section>
+        <!-- Testimonials Section -->
+        <section class="testimonials" id="testimonials">
+            <h2>What Our Guests Say</h2>
+            <div class="testimonial-cards">
+                <div class="testimonial-card animate">
+                    <p>"Amazing stay! The staff was so friendly and the rooms were spotless. Will come again!"</p>
+                    <span>- Priya S.</span>
+                </div>
+                <div class="testimonial-card animate">
+                    <p>"The spa and pool were fantastic. Loved the breakfast buffet!"</p>
+                    <span>- Rahul M.</span>
+                </div>
+                <div class="testimonial-card animate">
+                    <p>"Perfect location and great value for money. Highly recommended."</p>
+                    <span>- Anjali K.</span>
+                </div>
+            </div>
+        </section>
+        <!-- FAQ Section -->
+        <section class="faq" id="faq">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <div class="faq-item animate">
+                    <button class="faq-question" onclick="toggleFAQ(this)">What time is check-in and check-out?</button>
+                    <div class="faq-answer">Check-in is from 2:00 PM, and check-out is until 12:00 PM.</div>
+                </div>
+                <div class="faq-item animate">
+                    <button class="faq-question" onclick="toggleFAQ(this)">Is breakfast included in the room rate?</button>
+                    <div class="faq-answer">Yes, complimentary breakfast is included for all guests.</div>
+                </div>
+                <div class="faq-item animate">
+                    <button class="faq-question" onclick="toggleFAQ(this)">Do you offer airport shuttle service?</button>
+                    <div class="faq-answer">Yes, we provide airport shuttle service on request.</div>
+                </div>
+            </div>
+        </section>
+        <!-- Newsletter Section -->
+        <section class="newsletter" id="newsletter">
+            <h2>Subscribe to Our Newsletter</h2>
+            <form class="newsletter-form animate" onsubmit="return subscribeNewsletter(event)">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit">Subscribe</button>
+            </form>
+            <div class="newsletter-success" id="newsletter-success">Thank you for subscribing!</div>
+        </section>
+        <!-- Google Maps Section -->
+        <section class="map-section animate" id="map">
+            <h2>Find Us</h2>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.019019145409!2d144.9630579153167!3d-37.81410797975171!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad65d43f1f6e6b1%3A0x5045675218ce6e0!2sMelbourne%20VIC%2C%20Australia!5e0!3m2!1sen!2sin!4v1620211234567!5m2!1sen!2sin" width="100%" height="300" style="border:0; border-radius:12px;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </section>
+        <section class="contact" id="contact">
+            <h2>Contact Us</h2>
+            <form class="contact-form animate" onsubmit="return submitForm(event)">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+            <div class="contact-success" id="contact-success">Thank you for contacting us!</div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 GrandStay Hotel. All rights reserved.</p>
+        <a href="#" class="whatsapp-float" title="Chat with us on WhatsApp">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" width="48" height="48">
+        </a>
+    </footer>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</body>
+</html>
